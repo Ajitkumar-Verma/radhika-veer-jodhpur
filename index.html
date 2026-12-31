@@ -1,105 +1,40 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#162a21">
-<title>Marigold Courtyard · Rohan &amp; Kritika</title>
-<link rel="stylesheet" href="styles.css">
-<script src="invitation.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radhika &amp; Veer | Jodhpur</title>
+<meta name="description" content="Radhika and Veer are getting married in Jodhpur. A sample wedding invitation.">
+<meta property="og:title" content="Radhika &amp; Veer | Jodhpur"><meta property="og:type" content="website"><meta property="og:image" content="https://ajitkumar-verma.github.io/radhika-veer-jodhpur/assets/scene.webp">
+<meta name="theme-color" content="#b4472a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23b4472a%22%2F%3E%3Cg%20fill%3D%22%23ffb01f%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%228%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2213%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%2221%22%20cy%3D%2223%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%2223%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%2213%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%227%22%20fill%3D%22%23ff8a00%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="preload" as="image" href="assets/scene.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-<div class="garden-frame" aria-hidden="true">
-  <span class="garden-floral garden-floral-left"></span>
-  <span class="garden-floral garden-floral-right"></span>
-</div>
-<section class="cover" id="cover" aria-label="Open the wedding invitation" hidden>
-  <div class="cover-stage" aria-hidden="true"><span class="cover-slice"></span><span class="cover-slice"></span><span class="cover-slice"></span></div>
-  <button class="cover-button" type="button">
-    <span class="cover-symbol" aria-hidden="true">✺</span>
-    <span class="cover-initials" aria-hidden="true">R &amp; K</span>
-    <span>Tap to open</span>
-  </button>
-</section>
-<div class="invitation" id="invitation-book">
+<body class="locked">
+<div id="back"><canvas id="scene" aria-hidden="true"></canvas></div>
+<canvas id="petals" aria-hidden="true"></canvas>
+<div id="open"><canvas id="toran" aria-hidden="true"></canvas><div class="call"><p lang="hi">पधारो म्हारे देस</p><p>Radhika and Veer are getting married in Jodhpur.</p><button class="btn" id="part">Part the garlands</button></div><button id="skip">Skip</button></div>
+<header id="hero" data-window><div><h1 tabindex="-1"><span data-t="bride.first"></span> <i>weds</i> <span data-t="groom.first"></span></h1><p class="when"><span data-t="dateLine"></span>, <span data-t="city"></span></p></div></header>
 <main>
-<section class="hero" aria-labelledby="couple">
-<div class="hero-content">
-<p class="eyebrow">Together with their families</p>
-<h1 id="couple" tabindex="-1"><span>Rohan</span> <i>&amp;</i> <span>Kritika</span></h1>
-<div class="ornament" aria-hidden="true">✺</div>
-<p class="hero-date">Raipur, India</p>
-<p class="invitation-quote"><q>A little turmeric, a lot of dancing, and a lifetime together.</q></p>
-<p class="scroll-cue" aria-hidden="true">Scroll to discover <span>↓</span></p>
-</div>
-</section>
-<section class="paper centered panel" id="invitation" data-reveal>
-<p class="eyebrow">The invitation</p>
-<h2>Join us as we say <i>“I do”</i></h2>
-<p class="intro">With the blessings of their elders, the Prasad and Sharma families invite you to celebrate the wedding of their children.</p>
-<div class="family-grid">
-  <div class="family-card">
-    <p class="eyebrow">The Prasad family</p>
-    <h3>Rohan</h3>
-    <p class="family-label">Elder son of</p>
-    <p>Late Shri Rameshwar Prasad<br>and Smt. Shanti Devi</p>
-  </div>
-  <div class="family-card">
-    <p class="eyebrow">The Sharma family</p>
-    <h3>Kritika</h3>
-    <p class="family-label">Daughter of</p>
-    <p>Shri Alok Sharma<br>and Smt. Sunita Sharma</p>
-  </div>
-</div>
-<details class="family-relatives">
-  <summary>With love from our relatives</summary>
-  <dl>
-    <dt>Grandparents</dt><dd>Late Shri Ramprasad and Smt. Kaushalya Devi</dd>
-    <dt>Uncles and aunts</dt><dd>Shri Vijay Prasad and Smt. Rekha Prasad<br>Shri Rajesh Prasad and Smt. Anita Prasad</dd>
-    <dt>Brothers and sisters</dt><dd>Aman, Priya and Sneha</dd>
-  </dl>
-</details>
-<p class="invitation-quote"><q>Two families, one table, and room for everyone we love.</q></p>
-
-</section>
-<section class="date centered panel" id="date" data-reveal>
-<p class="eyebrow">Save the date</p>
-<h2>A day to <i>remember</i></h2>
-<p class="invitation-quote"><q>Some days find their way into every story we tell.</q></p>
-<div class="scratch-card">
-  <div class="scratch-heart">
-    <time id="wedding-date" datetime="2026-12-04">Friday<br><strong>4 December</strong><br>2026</time>
-    <canvas id="scratch-layer" width="600" height="540" aria-hidden="true" hidden></canvas>
-    <span id="scratch-hint" aria-hidden="true" hidden>Scratch here</span>
-  </div>
-  <button id="reveal-date" type="button" aria-controls="wedding-date" hidden>Reveal date without scratching</button>
-  <p id="scratch-status" class="sr-only" role="status"></p>
-  <p id="date-cheer" hidden>Let the celebrations begin!</p>
-</div>
-<div id="countdown" class="countdown" role="group" aria-label="Countdown to the wedding ceremony" hidden>
-<div><b data-unit="days">00</b><span>Days</span></div>
-<div><b data-unit="hours">00</b><span>Hours</span></div>
-<div><b data-unit="minutes">00</b><span>Minutes</span></div>
-<div><b data-unit="seconds">00</b><span>Seconds</span></div>
-</div>
-<p id="countdown-ended" hidden>Celebrating Rohan &amp; Kritika</p>
-</section>
-<section class="paper events panel" id="events" data-reveal>
-<div class="centered"><p class="eyebrow">Raipur, Chhattisgarh</p><h2>The <i>celebrations</i></h2><p class="invitation-quote"><q>Come for the blessings, stay for the dancing.</q></p></div>
-<div class="event-list">
-<article data-reveal><p class="event-date"><time datetime="2026-12-02">02 <span>December</span></time></p><div><h3>Haldi &amp; Sangeet</h3><p>Haldi at 4:00 PM · Sangeet at 7:00 PM</p><p class="venue">Sayaji Hotel, GE Road</p></div><a class="text-link" aria-label="Directions to Sayaji Hotel" href="https://www.google.com/maps/search/?api=1&amp;query=Sayaji%20Hotel%2C%20GE%20Road%2C%20Raipur%2C%20Chhattisgarh%20492006">Directions ↗</a>
-<iframe class="venue-map" title="Map of Sayaji Hotel" loading="lazy" src="https://maps.google.com/maps?q=Sayaji%20Hotel%2C%20GE%20Road%2C%20Raipur%2C%20Chhattisgarh%20492006&amp;z=15&amp;output=embed"></iframe>
-</article>
-<article data-reveal><p class="event-date"><time datetime="2026-12-04">04 <span>December</span></time></p><div><h3>Wedding Ceremony</h3><p>Jaimala &amp; Pheras from 7:30 PM</p><p class="venue">The Celebrations, VIP Road</p></div><a class="text-link" aria-label="Directions to The Celebrations" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Celebrations%2C%20VIP%20Road%2C%20Near%20Airport%2C%20Raipur%2C%20Chhattisgarh%20492015">Directions ↗</a>
-<iframe class="venue-map" title="Map of The Celebrations" loading="lazy" src="https://maps.google.com/maps?q=The%20Celebrations%2C%20VIP%20Road%2C%20Near%20Airport%2C%20Raipur%2C%20Chhattisgarh%20492015&amp;z=15&amp;output=embed"></iframe>
-</article>
-<article data-reveal><p class="event-date"><time datetime="2026-12-05">05 <span>December</span></time></p><div><h3>Reception</h3><p>From 7:00 PM</p><p class="venue">Hotel Babylon International, VIP Road</p></div><a class="text-link" aria-label="Directions to Hotel Babylon International" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel%20Babylon%20International%2C%20VIP%20Road%2C%20Raipur%2C%20Chhattisgarh%20492001">Directions ↗</a>
-<iframe class="venue-map" title="Map of Hotel Babylon International" loading="lazy" src="https://maps.google.com/maps?q=Hotel%20Babylon%20International%2C%20VIP%20Road%2C%20Raipur%2C%20Chhattisgarh%20492001&amp;z=15&amp;output=embed"></iframe>
-</article>
-</div>
-</section>
+<section id="invitation" class="lime"><svg class="mandana" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g id="md"><g transform="translate(0 0)"><path pathLength="1" d="M50 14 86 60 50 106 14 60z"/><path pathLength="1" d="M50 32 72 60 50 88 28 60z"/><path pathLength="1" d="M50 46c8 6 8 22 0 28-8-6-8-22 0-28z"/><path pathLength="1" d="M86 60c6-10 14-14 14-26M86 60c6 10 14 14 14 26M14 60C8 50 0 46 0 34M14 60C8 70 0 74 0 86"/></g><g transform="translate(100 0)"><path pathLength="1" d="M50 14 86 60 50 106 14 60z"/><path pathLength="1" d="M50 32 72 60 50 88 28 60z"/><path pathLength="1" d="M50 46c8 6 8 22 0 28-8-6-8-22 0-28z"/><path pathLength="1" d="M86 60c6-10 14-14 14-26M86 60c6 10 14 14 14 26M14 60C8 50 0 46 0 34M14 60C8 70 0 74 0 86"/></g><g transform="translate(200 0)"><path pathLength="1" d="M50 14 86 60 50 106 14 60z"/><path pathLength="1" d="M50 32 72 60 50 88 28 60z"/><path pathLength="1" d="M50 46c8 6 8 22 0 28-8-6-8-22 0-28z"/><path pathLength="1" d="M86 60c6-10 14-14 14-26M86 60c6 10 14 14 14 26M14 60C8 50 0 46 0 34M14 60C8 70 0 74 0 86"/></g><g transform="translate(300 0)"><path pathLength="1" d="M50 14 86 60 50 106 14 60z"/><path pathLength="1" d="M50 32 72 60 50 88 28 60z"/><path pathLength="1" d="M50 46c8 6 8 22 0 28-8-6-8-22 0-28z"/><path pathLength="1" d="M86 60c6-10 14-14 14-26M86 60c6 10 14 14 14 26M14 60C8 50 0 46 0 34M14 60C8 70 0 74 0 86"/></g><g transform="translate(400 0)"><path pathLength="1" d="M50 14 86 60 50 106 14 60z"/><path pathLength="1" d="M50 32 72 60 50 88 28 60z"/><path pathLength="1" d="M50 46c8 6 8 22 0 28-8-6-8-22 0-28z"/><path pathLength="1" d="M86 60c6-10 14-14 14-26M86 60c6 10 14 14 14 26M14 60C8 50 0 46 0 34M14 60C8 70 0 74 0 86"/></g><g transform="translate(500 0)"><path pathLength="1" d="M50 14 86 60 50 106 14 60z"/><path pathLength="1" d="M50 32 72 60 50 88 28 60z"/><path pathLength="1" d="M50 46c8 6 8 22 0 28-8-6-8-22 0-28z"/><path pathLength="1" d="M86 60c6-10 14-14 14-26M86 60c6 10 14 14 14 26M14 60C8 50 0 46 0 34M14 60C8 70 0 74 0 86"/></g><g transform="translate(600 0)"><path pathLength="1" d="M50 14 86 60 50 106 14 60z"/><path pathLength="1" d="M50 32 72 60 50 88 28 60z"/><path pathLength="1" d="M50 46c8 6 8 22 0 28-8-6-8-22 0-28z"/><path pathLength="1" d="M86 60c6-10 14-14 14-26M86 60c6 10 14 14 14 26M14 60C8 50 0 46 0 34M14 60C8 70 0 74 0 86"/></g><g transform="translate(700 0)"><path pathLength="1" d="M50 14 86 60 50 106 14 60z"/><path pathLength="1" d="M50 32 72 60 50 88 28 60z"/><path pathLength="1" d="M50 46c8 6 8 22 0 28-8-6-8-22 0-28z"/><path pathLength="1" d="M86 60c6-10 14-14 14-26M86 60c6 10 14 14 14 26M14 60C8 50 0 46 0 34M14 60C8 70 0 74 0 86"/></g><g transform="translate(800 0)"><path pathLength="1" d="M50 14 86 60 50 106 14 60z"/><path pathLength="1" d="M50 32 72 60 50 88 28 60z"/><path pathLength="1" d="M50 46c8 6 8 22 0 28-8-6-8-22 0-28z"/><path pathLength="1" d="M86 60c6-10 14-14 14-26M86 60c6 10 14 14 14 26M14 60C8 50 0 46 0 34M14 60C8 70 0 74 0 86"/></g><g transform="translate(900 0)"><path pathLength="1" d="M50 14 86 60 50 106 14 60z"/><path pathLength="1" d="M50 32 72 60 50 88 28 60z"/><path pathLength="1" d="M50 46c8 6 8 22 0 28-8-6-8-22 0-28z"/><path pathLength="1" d="M86 60c6-10 14-14 14-26M86 60c6 10 14 14 14 26M14 60C8 50 0 46 0 34M14 60C8 70 0 74 0 86"/></g><g transform="translate(1000 0)"><path pathLength="1" d="M50 14 86 60 50 106 14 60z"/><path pathLength="1" d="M50 32 72 60 50 88 28 60z"/><path pathLength="1" d="M50 46c8 6 8 22 0 28-8-6-8-22 0-28z"/><path pathLength="1" d="M86 60c6-10 14-14 14-26M86 60c6 10 14 14 14 26M14 60C8 50 0 46 0 34M14 60C8 70 0 74 0 86"/></g><g transform="translate(1100 0)"><path pathLength="1" d="M50 14 86 60 50 106 14 60z"/><path pathLength="1" d="M50 32 72 60 50 88 28 60z"/><path pathLength="1" d="M50 46c8 6 8 22 0 28-8-6-8-22 0-28z"/><path pathLength="1" d="M86 60c6-10 14-14 14-26M86 60c6 10 14 14 14 26M14 60C8 50 0 46 0 34M14 60C8 70 0 74 0 86"/></g></g></svg><div class="wrap"><h2 class="rise"><span data-t="message"></span></h2><div class="families rise"><p><b><span data-t="bride.first"></span> <span data-t="bride.last"></span></b>daughter of <span data-t="bride.parents"></span></p><p><b><span data-t="groom.first"></span> <span data-t="groom.last"></span></b>son of <span data-t="groom.parents"></span></p></div></div></section>
+<section id="date" class="haldi"><div class="wrap"><h2 class="rise">There is a date under the haldi</h2><div class="thali" id="thali"><time id="when"><b>4</b>December<br>2027</time><canvas id="paste" width="520" height="520" aria-hidden="true"></canvas></div><p><button class="btn" id="rub">Rub it off for me</button></p><div class="count" role="group" aria-label="Time left until the wedding"><div><b data-unit="days">00</b><span>Days</span></div><div><b data-unit="hours">00</b><span>Hours</span></div><div><b data-unit="minutes">00</b><span>Minutes</span></div><div><b data-unit="seconds">00</b><span>Seconds</span></div></div><p><button class="link" id="save">Add to calendar</button></p></div></section>
+<section id="events" class="lime"><div class="wrap"><h2 class="rise">Open the jharokhas</h2><div id="jharokhas"></div></div></section>
+<section id="venue" class="window" data-window><div class="wrap"><div class="board rise"><h2><span data-t="venue.name"></span></h2><p><span data-t="venue.address"></span></p><p><span data-t="venue.note"></span></p><a class="btn" id="map" target="_blank" rel="noopener">Get directions</a></div></div></section>
+<section id="reply" class="haldi"><div class="wrap slim"><h2 class="rise">Coming? Tell the drummers</h2><p><span data-t="replyBy"></span></p><form id="reply-form">
+    <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+    <fieldset><legend>Will you join us?</legend><label class="radio"><input type="radio" name="join" value="yes" checked> Yes, gladly</label><label class="radio"><input type="radio" name="join" value="no"> No, with love</label></fieldset>
+    <div class="row coming"><label for="guests">Number of guests</label><span class="stepper"><button type="button" data-step="-1" aria-label="Fewer guests"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg></button><input id="guests" name="guests" value="1" readonly><button type="button" data-step="1" aria-label="More guests"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg></button></span></div>
+    <fieldset class="coming"><legend>Which celebrations?</legend><div id="event-checks"></div></fieldset>
+    <label>A wish for us (optional)<textarea name="wish" rows="2" maxlength="400"></textarea></label>
+    <button class="send">Preview reply</button>
+  </form></div></section>
 </main>
-<footer class="centered panel" data-reveal><div class="ornament" aria-hidden="true">✺</div><h2>See you in <i>Raipur</i></h2><p class="invitation-quote"><q>The sweetest part will be sharing it with you.</q></p><p>With love, Rohan &amp; Kritika and their families</p></footer>
-</div>
+<footer id="end" data-window><h2>Khamma ghani, see you in Jodhpur</h2><p><span data-t="bride.first"></span> and <span data-t="groom.first"></span></p><p><button class="link" id="again">Hang the garlands again</button></p></footer>
+<button id="music" data-music aria-label="Play music"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12M9 18a2.5 2.5 0 1 1-2.5-2.5A2.5 2.5 0 0 1 9 18ZM19 16a2.5 2.5 0 1 1-2.5-2.5A2.5 2.5 0 0 1 19 16ZM9 9l10-2"/></svg></button>
+<dialog id="reply-preview" aria-label="Your reply"><div id="reply-text"></div><p id="reply-note">Preview only. Your reply will not be sent.</p><a id="reply-send" class="send" target="_blank" rel="noopener">Send on WhatsApp</a> <button class="link" id="reply-close">Close</button></dialog>
+<script src="config.js"></script><script src="music.js"></script><script src="core.js"></script><script src="scene.js"></script><script src="script.js"></script>
 </body>
 </html>
